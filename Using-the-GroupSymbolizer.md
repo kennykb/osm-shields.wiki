@@ -8,7 +8,7 @@ The example on the page cited above is certainly informative about how informati
 
 The example in the Mapnik wiki page isn't too far removed from the **GroupSymbolizer** that is used in practice. Rather than a profusion of conditionals, though, it simply presumes that every shield to be rendered has an external graphic file dedicated to it.  That means that a single **ShieldSymbolizer** or **PointSymbolizer** can render everything. The rendering style looks like:
 
-```xml```
+```xml
   <Style name="road-shield">
     <Rule>
       <GroupSymbolizer start-column="1" num-columns="8"
