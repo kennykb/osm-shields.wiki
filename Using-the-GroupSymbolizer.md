@@ -143,7 +143,6 @@ Given these two tables, retrieving a set of concurrent routes for a given way is
 4. Join the result to the **osm_shield_graphics** table, to decorate each route with its graphics ID and cast out ones for which no shield is available. The SQL query to do this is somewhat verbose, but given the road map above should be fairly straightforward to interpret. All of the tables are indexed so that the individual joins are unique index scans, and the query is quite performant at rendering time.
 
 ```sql
-      WITH q10 AS (
         SELECT ln.osm_id AS id,
 	       ln.way AS way,
 	       rt.network AS network,
