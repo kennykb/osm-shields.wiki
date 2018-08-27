@@ -164,3 +164,4 @@ Given these two tables, retrieving a set of concurrent routes for a given way is
 ```
 ## Where do the auxiliary tables come from?
 
+See [Maintaining the association between ways and routes](https://github.com/kennykb/osm-shields/wiki/Maintaining-the-association-between-ways-and-routes)
