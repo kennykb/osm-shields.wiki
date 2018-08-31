@@ -25,7 +25,7 @@ Important service procedures are
 
 ## Networks most needed
 
-As of 2018-08-22, the top twenty networks, in terms of number of distinct routes that belong to them, that do not have templates to render their shields are listed in the following table. Contributing the SVG files to handle these (with the %num%, %suf% and %mod% substituents as needed), even if no programming is done, would be very much appreciated. 
+As of 2018-08-31, the largest networks, in terms of number of distinct routes that belong to them, that do not have templates to render their shields are listed in the following table. Contributing the SVG files to handle these (with the %num%, %suf% and %mod% substituents as needed), even if no programming is done, would be very much appreciated. 
 
 Network | Ways
 --------|-----
@@ -35,16 +35,13 @@ US:OH:LUC | 216
 CA:NB | 182
 US:CA:CR | 167
 US:TX:Guadalupe | 157
-CA:ON:secondary | 136
 CA:NL:R | 135
 US:WI:Rustic | 114
 US:OH:SUM:Bath | 109
 US:OH:MED | 99
 US:OH:STA | 96
-CA:ON:primary | 86
 US:MN:legislative | 81
 CA:NS:R | 80
-CA:ON:Niagara | 80
 US:NJ:CR | 78
 US:OH:MED:Sharon | 78
 US:TX:Wood | 76
