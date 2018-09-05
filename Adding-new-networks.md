@@ -36,7 +36,7 @@ US:OH:SUM:Bath | 109 | Township roads in Bath, Summit County, OH
 US:MN:legislative | 81 | Historic route numbers, should these be unsigned_ref?
 US:TX:Wood | 76 |
 US:OH:POR | 41 | Portage County, OH
-US:OH:FAY | 35 | Fayette County, OH (This county appears not to use reassurance markers. Its route numbers appear only on blade signs, which have two lines "TWP|nn" or "CO|nn" in white on green)
+US:OH:FAY | 35 | Fayette County, OH (This county appears not to use reassurance markers. Its route numbers appear only on blade signs, which have two lines "TWP\|nn" or "CO\|nn" in white on green)
 US:GA:Fannin | 34 | No idea what Georgia uses for county road markers!
 CA:ON:Waterloo:Wellesley | 32 |
 US:ADHS | 29 | Appalachian development highway system. Are these refs usually signed? A blue-on-white US Highway sign exists for some, but some are interstates, or state or county roads.
