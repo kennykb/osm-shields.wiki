@@ -25,24 +25,19 @@ Important service procedures are
 
 ## Networks most needed
 
-As of 2018-08-31, the largest networks, in terms of number of distinct routes that belong to them, that do not have templates to render their shields are listed in the following table. Contributing the SVG files to handle these (with the %num%, %suf% and %mod% substituents as needed), even if no programming is done, would be very much appreciated. 
+As of 2018-09-04, the state- and province-wide networks of all fifty states and all Canadian provinces all have pictorial markers.
 
-Network | Ways
---------|-----
-CA:PEI | 241
-US:MT:secondary | 235
-US:OH:LUC | 216
-CA:NB | 182
-US:CA:CR | 167
-US:TX:Guadalupe | 157
-CA:NL:R | 135
-US:WI:Rustic | 114
-US:OH:SUM:Bath | 109
-US:OH:MED | 99
-US:OH:STA | 96
-US:MN:legislative | 81
-CA:NS:R | 80
-US:NJ:CR | 78
-US:OH:MED:Sharon | 78
-US:TX:Wood | 76
-US:MN:Ramsey | 69
+As of 2018-09-04, the largest networks, in terms of number of distinct routes that belong to them, that do not have templates to render their markers are listed in the following table. Contributing the SVG files to handle these (with the %num%, %suf% and %mod% substituents as needed), even if no programming is done, would be very much appreciated. 
+
+Network | Ways | Remarks
+--------|------|--------
+US:TX:Guadalupe | 157 | No idea what Texas uses for county road markers!
+US:OH:SUM:Bath | 109 | Township roads in Bath, Summit County, OH
+US:MN:legislative | 81 | Historic route numbers, should these be unsigned_ref?
+US:TX:Wood | 76 |
+US:OH:POR | 41 | Portage County, OH
+US:OH:FAY | 35 | Fayette County, OH (This county appears not to use reassurance markers. Its route numbers appear only on blade signs, which have two lines "TWP|nn" or "CO|nn" in white on green)
+US:GA:Fannin | 34 | No idea what Georgia uses for county road markers!
+CA:ON:Waterloo:Wellesley | 32 |
+US:ADHS | 29 | Appalachian development highway system. Are these refs usually signed? A blue-on-white US Highway sign exists for some, but some are interstates, or state or county roads.
+US:OH:WAY:Chester | 28 | Chester Township, Wayne County, OH
