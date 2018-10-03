@@ -1,4 +1,7 @@
-# Proposal: Include route relation information in osm2pgsql's database schema
+**NOTE:** The proponent has received fairly unambiguous feedback from the maintainers of _osm2pgsql_ that the proposal in its current form is unacceptable, and it appears likely that any change that continues to address the requirements of this project can be developed that will meet all the constraints needed to make it acceptable. Alternative approaches are being sought.
+
+
+# [WITHDRAWN] Proposal: Include route relation information in osm2pgsql's database schema
 
 Kevin B. Kenny | [email](mailto:kevin.b.kenny@gmail.com) | [OSM user 'ke9tv'](https://www.openstreetmap.org/user/ke9tv) | [Github user 'kennykb'](https://github.com/kennykb)
 
