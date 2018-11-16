@@ -1,4 +1,4 @@
-**NOTE:** The proponent has received fairly unambiguous feedback from the maintainers of _osm2pgsql_ that the proposal in its current form is unacceptable, and it appears likely that any change that continues to address the requirements of this project can be developed that will meet all the constraints needed to make it acceptable. Alternative approaches are being sought.
+**NOTE:** The proponent has received fairly unambiguous feedback from the maintainers of _osm2pgsql_ that the proposal in its current form is unacceptable, and it appears unlikely that any change that continues to address the requirements of this project can be developed that will meet all the constraints needed to make it acceptable. Alternative approaches are being sought.
 
 
 # [WITHDRAWN] Proposal: Include route relation information in osm2pgsql's database schema
